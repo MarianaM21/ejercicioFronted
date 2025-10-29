@@ -1,0 +1,19 @@
+<h1>{{ titulo }}</h1>
+<h3>{{ subtitulo }}</h3>
+
+<p>El contador actual es: <strong>{{ contador }}</strong></p>
+
+<div *ngIf="mostrarImagen">
+  <img src="https://angular.io/assets/images/logos/angular/angular.svg" 
+     alt="Angular logo" width="400">
+</div>
+
+<button (click)="incrementar()" [disabled]="botonDeshabilitado">
+  Incrementar contador
+</button>
+
+<button (click)="alternarImagen()">
+  Mostrar/Ocultar imagen
+</button>
+
+
